@@ -2,6 +2,26 @@
 
 This guide will help you set up the Aden Agent Framework and build your first agent.
 
+## Who Is This For?
+
+Hive is the open-source agent framework developed by the Aden team.
+Aden is the broader platform built on top of Hive.
+
+Hive is designed for teams who want AI agents to run real-world,
+production-oriented workflows — not simple demos or experiments.
+
+### New to AI Agents?
+
+If you are completely new, you do NOT need to understand the full framework.
+
+Start with:
+1. Reading this file end-to-end once
+2. Focusing only on the idea of **goal → agent → execution**
+3. Ignoring advanced folders like `core/` and `tools/` for now
+
+Your first goal is understanding the concepts, not writing code.
+
+
 ## Prerequisites
 
 - **Python 3.11+** ([Download](https://www.python.org/downloads/)) - Python 3.12 or 3.13 recommended
